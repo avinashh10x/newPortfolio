@@ -85,15 +85,14 @@ export default function AboutIntro() {
             22yo CSE Graduate (&apos;25) building products with real traction.
             Currently contributing at{" "}
             <ClickableText text="DZINR" href="https://dzinrstudio.com/" />, a
-            Branding Studio platform serving 10K+ monthly visitors, while
-            independently building{" "}
-            <ClickableText text="Gridme" href="https://gridme.in" />, a precision
-            layout engine for Adobe Illustrator that helps designers generate
-            production-ready grids in seconds. I ship fast, solve real user
-            problems, and turn ideas into scalable products. Explore my work and
-            follow along on{" "}
-            <ClickableText text="X" href="https://x.com/avinash10x" />, or explore
-            my <ClickableText text="GitHub" href="https://github.com/avinashh10x" />
+            Branding Studio platform serving 10K+ monthly visitors, while building{" "}
+            <ClickableText text="GridMe" href="https://gridme.in" />, an Adobe
+            approved Illustrator plugin, now live on the Adobe Marketplace, that helps
+            designers generate production-ready grids in seconds. I ship fast, solve
+            real user problems, and turn ideas into scalable products. Explore my work
+            and follow along on{" "}
+            <ClickableText text="X" href="https://x.com/avinash10x" />, or explore my{" "}
+            <ClickableText text="GitHub" href="https://github.com/avinashh10x" />
           </p>
         </div>
       </div>
