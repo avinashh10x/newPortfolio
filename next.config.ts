@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async redirects() {
+    // Old resume URL, still linked from older applications.
+    return [{ source: "/avinash.pdf", destination: "/avi.pdf", permanent: true }];
+  },
   images: {
     remotePatterns: [
       {
