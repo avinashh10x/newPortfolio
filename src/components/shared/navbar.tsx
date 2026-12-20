@@ -20,7 +20,7 @@ import { useViewTransitionThemeToggle } from "@/hooks/useViewTransitionThemeTogg
 import SoundLink from "./SoundLink";
 import { TwitterIcon } from "../TwitterIcon";
 import { HouseIcon } from "../HouseIcon";
-import { MailIcon } from "../MailIcon";
+import { WhatsAppIcon } from "../WhatsAppIcon";
 import { MoonIcon } from "../MoonIcon";
 import { SunIcon } from "../SunIcon";
 import { LinkedInIcon } from "../LinkedinIcon";
@@ -66,9 +66,10 @@ const CONTACT_LINKS: MenuLink[] = [
     target: "_blank",
   },
   {
-    name: "Mail",
-    href: "mailto:Avinashbuilds@gmail.com",
-    icon: <MailIcon size={22} />,
+    name: "WhatsApp",
+    href: "https://wa.me/916239378916",
+    icon: <WhatsAppIcon size={22} />,
+    target: "_blank",
   },
 ];
 
